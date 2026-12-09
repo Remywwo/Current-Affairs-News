@@ -24,6 +24,23 @@
   },
   "items": [
     {
+      "id": "sp-2026-12-09-fe037147",
+      "date": "2026-12-09",
+      "category": "致电致信",
+      "topic": "致电致信",
+      "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
+      "subtitle": null,
+      "place": null,
+      "source": "新华社 / 新华网",
+      "sourceUrl": "https://www.news.cn/politics/leaders/20261209/c5a6e4bd982d4b3b879db4f082e6d5f6/c.html",
+      "keyPoints": [
+        "习近平指出，中国同佛得角传统友好。建交50年来，双方始终相互尊重、平等相待，在涉及彼此核心利益和重大关切问题上相互支持，各领域务实合作成果丰硕。我高度重视中佛关系发展，愿同内韦斯总统一道努力，引领中佛战略伙伴关系不断走深走实，更好造福两国人民。"
+      ],
+      "quote": null,
+      "_code": 200,
+      "autoPoints": true
+    },
+    {
       "id": "sp-2026-12-08-f3ec5687",
       "date": "2026-12-08",
       "category": "致电致信",
