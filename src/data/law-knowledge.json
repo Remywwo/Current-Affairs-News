@@ -14,17 +14,9 @@
     "lastRun": {
       "at": "2026-12-16",
       "total": 75,
-      "invalidLinks": 1,
+      "invalidLinks": 0,
       "warnLinks": 0
-    },
-    "needsReview": [
-      {
-        "id": "lv-license-02",
-        "code": "TimeoutError",
-        "sourceUrl": "http://www.npc.gov.cn/zgrdw/npc/xinwen/2019-05/07/content_2086830.htm",
-        "note": "链接已失效，需人工复核该条法条依据"
-      }
-    ]
+    }
   },
   "items": [
     {
