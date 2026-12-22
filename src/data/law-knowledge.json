@@ -14,47 +14,9 @@
     "lastRun": {
       "at": "2026-12-22",
       "total": 75,
-      "invalidLinks": 6,
+      "invalidLinks": 0,
       "warnLinks": 0
-    },
-    "needsReview": [
-      {
-        "id": "lv-criminal-01",
-        "code": 420,
-        "sourceUrl": "https://www.ccdi.gov.cn/fgk/law_display/71047",
-        "note": "链接已失效，需人工复核该条法条依据"
-      },
-      {
-        "id": "lv-criminal-02",
-        "code": 420,
-        "sourceUrl": "https://www.ccdi.gov.cn/fgk/law_display/71047",
-        "note": "链接已失效，需人工复核该条法条依据"
-      },
-      {
-        "id": "lv-criminal-03",
-        "code": 420,
-        "sourceUrl": "https://www.ccdi.gov.cn/fgk/law_display/71047",
-        "note": "链接已失效，需人工复核该条法条依据"
-      },
-      {
-        "id": "lv-criminal-04",
-        "code": 420,
-        "sourceUrl": "https://www.ccdi.gov.cn/fgk/law_display/71047",
-        "note": "链接已失效，需人工复核该条法条依据"
-      },
-      {
-        "id": "lv-criminal-05",
-        "code": 420,
-        "sourceUrl": "https://www.ccdi.gov.cn/fgk/law_display/71047",
-        "note": "链接已失效，需人工复核该条法条依据"
-      },
-      {
-        "id": "lv-criminal-06",
-        "code": 420,
-        "sourceUrl": "https://www.ccdi.gov.cn/fgk/law_display/71047",
-        "note": "链接已失效，需人工复核该条法条依据"
-      }
-    ]
+    }
   },
   "items": [
     {
