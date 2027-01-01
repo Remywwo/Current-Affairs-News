@@ -14,9 +14,17 @@
     "lastRun": {
       "at": "2027-01-01",
       "total": 75,
-      "invalidLinks": 0,
+      "invalidLinks": 1,
       "warnLinks": 0
-    }
+    },
+    "needsReview": [
+      {
+        "id": "lv-force-01",
+        "code": "TimeoutError",
+        "sourceUrl": "https://www.court.gov.cn/zixun/xiangqing/2888.html",
+        "note": "链接已失效，需人工复核该条法条依据"
+      }
+    ]
   },
   "items": [
     {
